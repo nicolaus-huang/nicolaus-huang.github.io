@@ -17,7 +17,7 @@ cv:
       - company: Alibaba
         position: Algorithm Engineer
         start_date:
-        end_date: Present
+        end_date: present
         summary: "Working on the Qwen app. Engineering in data pipeline, implemented instant cross-modal retrieval engine and de-duplication over 6B image data. Contributed in the image captioning, score filtering and world-knowledge re-balancing. Contributed in model application & post-training side, including the LoRA-tuning, tool-using, prompt-enhancer, user intent analysis and few-steps distillation, model quantization and deployment, etc. Contributed to data section in Z-image and one paper submitted in CVPR 2026."
       - company: Tiamat AI (Startup)
         position: AIGC Algorithm Engineer Intern
@@ -58,15 +58,3 @@ cv:
         keywords: "Python, C++, SQL, C, JavaScript"
       - name: Skills
         keywords: "Diffusion models, Deep Learning, Web Development, Hardware Development"
-
-    Publications: []
-
-    Volunteer: []
-
-    Interests: []
-
-    Certificates: []
-
-    Projects: []
-
-    References: []
