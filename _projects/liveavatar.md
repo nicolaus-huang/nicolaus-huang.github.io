@@ -2,9 +2,10 @@
 layout: page
 title: Live Avatar
 description: Real-time streaming avatar generation with infinite-length interactive video
-img: assets/img/liveavatar_preview.png
+img: assets/img/liveavatar_teaser.png
 importance: 1
 category: work
+redirect: https://liveavatar.github.io/
 ---
 
 ## Live Avatar: Real-Time Interactive Avatar Generation
