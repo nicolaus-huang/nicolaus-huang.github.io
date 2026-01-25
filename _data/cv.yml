@@ -63,27 +63,26 @@ cv:
 
     Publications:
       - title: "Z-Image: An Efficient Image Generation Foundation Model with Single-Stream Diffusion Transformer"
-        authors: "Cai, H., Cao, S., Du, R., Gao, P., Hoi, S., Hou, Z., **Huang, S.**, et al."
+        authors: "Cai, H., Cao, S., Du, R., Gao, P., Hoi, S., Hou, Z., Huang, S., et al."
         journal: "arXiv preprint arXiv:2511.22699"
-        year: 2025
+        date: 2025
       - title: "Live avatar: Streaming real-time audio-driven avatar generation with infinite length"
-        authors: "Huang, Y., Guo, H., Wu, F., Zhang, S., **Huang, S.**, et al."
+        authors: "Huang, Y., Guo, H., Wu, F., Zhang, S., Huang, S., et al."
         journal: "arXiv preprint arXiv:2512.04677"
-        year: 2025
+        date: 2025
       - title: "Arteditor: Learning customized instructional image editor from few-shot examples"
-        authors: "**Huang, S.**, Song, Y., Zhang, Y., Guo, H., Wang, X., Liu, J."
+        authors: "Huang, S., Song, Y., Zhang, Y., Guo, H., Wang, X., Liu, J."
         journal: "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)"
-        year: 2025
+        date: 2025
       - title: "Open-sora 2.0: Training a commercial-level video generation model in $200k"
         authors: "Peng, X., Zheng, Z., Shen, C., Young, T., Guo, X., Wang, B., Xu, H., Liu, H., Jiang, M., Li, W., et al."
         journal: "arXiv preprint arXiv:2503.09642"
-        year: 2025
+        date: 2025
       - title: "ProcessPainter: Learning to draw from sequence data"
-        authors: "Song, Y., **Huang, S.**, Yao, C., Ci, H., Ye, X., Liu, J., Zhang, Y., Shou, M. Z."
+        authors: "Song, Y., Huang, S., Yao, C., Ci, H., Ye, X., Liu, J., Zhang, Y., Shou, M. Z."
         journal: "SIGGRAPH Asia 2024 Conference Papers"
-        year: 2024
+        date: 2024
 
-    Volunteer: []
     Interests:
       - Strategic games
       - Writing
