@@ -1,13 +1,13 @@
 ---
 layout: post
-title: "Recruiting: Building the Future of Mathematical Education with AI"
+title: "### [Open Source] Team up Core Contributors - Easymath-wiki"
 date: 2026-01-25
 description: Join us in transforming Easymath-wiki into an agent-based mathematical knowledge system that bridges theory and AI applications.
 tags: recruiting mathematics AI agent
 categories: announcements
 ---
 
-### [Open Source] Core Contributors - Easymath-wiki
+
 
 **The Mission**
 **Easymath-wiki** is an undergraduate-led mathematics encyclopedia inspired by the open-source spirit. We are now transitioning the platform to be fully **Agent-based**, aiming to bridge the gap between abstract mathematical theory and practical AI applications through real-time visualization and reasoning.

@@ -1,13 +1,11 @@
 ---
 layout: post
-title: "Hiring: Digital Avatar Interns - Building the Future of Personal AI Assistants"
+title: "[Hiring] Research Intern - Live Avatar (Alibaba Qwen Team)"
 date: 2026-01-25
 description: Join us in bringing Live Avatar to Qwen App and revolutionizing how people interact with AI and present themselves online.
 tags: hiring digital-avatar AI research-intern
 categories: announcements
 ---
-
-### [Hiring] Research Intern - Live Avatar (Alibaba Qwen Team)
 
 **About the Project**
 Join the Alibaba Qwen team to work on **Live Avatar**, a cutting-edge project dedicated to building the next generation of real-time, interactive digital avatars.
