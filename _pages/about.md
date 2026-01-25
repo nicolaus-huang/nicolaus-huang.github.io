@@ -27,17 +27,20 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an **Algorithm Engineer at Alibaba**, working on the **Qwen app** where I focus on building cutting-edge AI systems. My work spans data engineering, multimodal retrieval, and model applications—from implementing instant cross-modal retrieval engines over 6B+ images to contributing to model post-training, quantization, and deployment.
+**About Me**
 
-I have contributed to several high-impact projects including **Z-Image** (an efficient image generation foundation model), **Live Avatar** (real-time streaming avatar generation), **Open-Sora** (commercial-level video generation), and **ProcessPainter** (learning to draw from sequence data). My research has been published at top-tier venues including **ICCV**, **SIGGRAPH Asia**, and featured in multiple arXiv preprints.
+I am an **Algorithm Engineer at Alibaba Group**, currently working on the **Qwen App** (C-side). My expertise lies at the intersection of **Generative AI** and **Large-Scale Systems**, bridging the gap between cutting-edge research and production deployment.
 
-**🔥 I am actively recruiting research interns!** I have multiple exciting opportunities:
-- **Digital Avatar Interns**: Building the future of personal AI assistants with Live Avatar on Qwen App
-- **Multimodal Data Diagnostic Tool**: Creating powerful semantic retrieval systems for 100B+ data points
-- **Easymath-wiki Contributors**: Transforming mathematical education with AI agents
+At Alibaba, I focus on:
 
-If you're passionate about AI research, real-world applications, and working with world-class teams, I'd love to hear from you. Check out the announcements below for details!
+* **Multimodal Data Retrival:** Architecting instant cross-modal retrieval engines handling **10B+ multimodal data**.
+* **Model Engineering:** working on post-training (SFT/RLHF), quantization, and efficient deployment of foundation models.
 
-Previously, I completed my **Master's in Data Science and Machine Learning** at the **National University of Singapore** (2023-2025). I have held research internships at **Tiamat AI** (Shanghai) and **HPC AI TECHNOLOGY** (Singapore), where I gained extensive experience in AIGC, video generation, and large-scale data processing.
+Prior to Alibaba, I obtained my M.Sc. in Data Science and Machine Learning from the **National University of Singapore (NUS)** and conducted research at **Tiamat AI** and **HPC-AI Tech**. My research has been published in top-tier venues including **ICCV** and **SIGGRAPH Asia**.
 
-My research interests include **diffusion models**, **multimodal learning**, **video generation**, and **AI system engineering**. I'm passionate about building efficient, powerful AI models that serve real users at scale.
+**🔥 I am Hiring!**
+I am actively looking for passionate Research Interns to join the Qwen team. If you are interested in the following topics, please reach out:
+
+* **[Live Avatar](https://liveavatar.github.io/):** Real-time, infinite-length avatar generation (requires Diffusion/Video Gen exp).
+* **[Multimodal Data Systems](https://github.com/Alibaba-Quark/LiveAvatar):** Building retrieval systems for **100B+** data points (requires RAG/Vector DB/SFT exp).
+* **[Easymath-wiki](https://easymath-wiki.org/):** Open-source contribution for AI-driven math education.
