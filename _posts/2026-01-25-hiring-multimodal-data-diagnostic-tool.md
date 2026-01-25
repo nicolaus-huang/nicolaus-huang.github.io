@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Hiring: Building the Ultimate Multimodal Data Diagnostic Tool"
+title: "[Hiring] Research Intern - Ultimate Multimodal Data Diagnostic Tool (Alibaba Qwen Team)"
 date: 2026-01-25
 description: We are looking for research interns to build a powerful multimodal semantic retrieval system at Alibaba Qwen.
 tags: hiring recruitment research-intern
