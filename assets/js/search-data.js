@@ -39,7 +39,7 @@ ninja.data = [{
           },
         },{id: "post-open-source-team-up-core-contributors-easymath-wiki",
         
-          title: "### [Open Source] Team up Core Contributors - Easymath-wiki",
+          title: "[Open Source] Team up Core Contributors - Easymath-wiki",
         
         description: "Join us in transforming Easymath-wiki into an agent-based mathematical knowledge system that bridges theory and AI applications.",
         section: "Posts",
@@ -48,9 +48,9 @@ ninja.data = [{
             window.location.href = "/blog/2026/recruiting-easymath-wiki/";
           
         },
-      },{id: "post-hiring-research-intern-ultimate-multimodal-data-diagnostic-tool-alibaba-qwen-team",
+      },{id: "post-hiring-research-intern-multimodal-data-retrival-alibaba-qwen-team",
         
-          title: "[Hiring] Research Intern - Ultimate Multimodal Data Diagnostic Tool (Alibaba Qwen Team)",
+          title: "[Hiring] Research Intern - Multimodal Data Retrival (Alibaba Qwen Team)",
         
         description: "We are looking for research interns to build a powerful multimodal semantic retrieval system at Alibaba Qwen.",
         section: "Posts",
