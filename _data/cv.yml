@@ -21,13 +21,15 @@ cv:
         summary: "Working on the Qwen app. Engineering in data pipeline, implemented instant cross-modal retrieval engine and de-duplication over 6B image data. Contributed in the image captioning, score filtering and world-knowledge re-balancing. Contributed in model application & post-training side, including the LoRA-tuning, tool-using, prompt-enhancer, user intent analysis and few-steps distillation, model quantization and deployment, etc. Contributed to data section in Z-image and one paper submitted in CVPR 2026."
       - company: Tiamat AI (Startup)
         position: AIGC Algorithm Engineer Intern
-        start_date:
-        end_date:
+        location: Shanghai
+        start_date: 2024-03
+        end_date: 2025-01
         summary: "Conducted research to meet business needs, built models for characterized image generation and story telling, built large-scale data-processing cluster using Ray. Contributed one ICCV paper and one SIGGRAPH Asia paper."
       - company: HPC AI TECHNOLOGY PTE. LTD. (Startup)
         position: Video Generation Engineer Intern
-        start_date:
-        end_date:
+        location: Singapore
+        start_date: 2025-01
+        end_date: 2025-05
         summary: "Engineered in the Open-Sora project as an intern, optimized the data processing pipeline, training infrastructure and inference engine, contributed inference scaling section in the tech report of Open-Sora 2.0."
     Education:
       - institution: National University of Singapore
@@ -59,9 +61,55 @@ cv:
       - name: Skills
         keywords: "Diffusion models, Deep Learning, Web Development, Hardware Development"
 
-    Publications: []
+    Publications:
+      - title: "Z-Image: An Efficient Image Generation Foundation Model with Single-Stream Diffusion Transformer"
+        authors: "Cai, H., Cao, S., Du, R., Gao, P., Hoi, S., Hou, Z., **Huang, S.**, et al."
+        journal: "arXiv preprint arXiv:2511.22699"
+        year: 2025
+      - title: "Live avatar: Streaming real-time audio-driven avatar generation with infinite length"
+        authors: "Huang, Y., Guo, H., Wu, F., Zhang, S., **Huang, S.**, et al."
+        journal: "arXiv preprint arXiv:2512.04677"
+        year: 2025
+      - title: "Arteditor: Learning customized instructional image editor from few-shot examples"
+        authors: "**Huang, S.**, Song, Y., Zhang, Y., Guo, H., Wang, X., Liu, J."
+        journal: "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)"
+        year: 2025
+      - title: "Open-sora 2.0: Training a commercial-level video generation model in $200k"
+        authors: "Peng, X., Zheng, Z., Shen, C., Young, T., Guo, X., Wang, B., Xu, H., Liu, H., Jiang, M., Li, W., et al."
+        journal: "arXiv preprint arXiv:2503.09642"
+        year: 2025
+      - title: "ProcessPainter: Learning to draw from sequence data"
+        authors: "Song, Y., **Huang, S.**, Yao, C., Ci, H., Ye, X., Liu, J., Zhang, Y., Shou, M. Z."
+        journal: "SIGGRAPH Asia 2024 Conference Papers"
+        year: 2024
+
     Volunteer: []
-    Interests: []
-    Certificates: []
-    Projects: []
-    References: []
+    Interests:
+      - Strategic games
+      - Writing
+      - Reading
+    Certificates:
+      - name: "Class C1 Motor Vehicle Driving License"
+
+    Projects:
+      - name: "Easymath-wiki"
+        description: "A mathematics encyclopedia built and maintained by undergraduate mathematics students, embracing the Agent era for mathematical education"
+        url: "https://easymath-wiki.org/"
+      - name: "Z-Image"
+        description: "An efficient image generation foundation model with single-stream diffusion transformer"
+        url: "https://github.com/Tongyi-MAI/Z-Image"
+      - name: "Live Avatar"
+        description: "Streaming real-time audio-driven avatar generation with infinite length"
+        url: "https://github.com/Alibaba-Quark/LiveAvatar"
+      - name: "Open-Sora"
+        description: "Training a commercial-level video generation model, contributed to data processing pipeline and inference engine optimization"
+        url: "https://github.com/hpcaitech/Open-Sora"
+      - name: "ProcessPainter"
+        description: "Learning to draw from sequence data, presented at SIGGRAPH Asia 2024"
+        url: "https://github.com/nicolaus-huang/ProcessPainter"
+      - name: "PhotoDoodle (Arteditor)"
+        description: "Learning customized instructional image editor from few-shot examples"
+        url: "https://github.com/showlab/PhotoDoodle"
+
+    References:
+      - "Available upon request"
