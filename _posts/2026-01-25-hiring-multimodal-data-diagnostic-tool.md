@@ -1,37 +1,35 @@
 ---
 layout: post
-title: "[Hiring] Research Intern - Ultimate Multimodal Data Diagnostic Tool (Alibaba Qwen Team)"
+title: "[Hiring] Research Intern - Multimodal Data Retrival (Alibaba Qwen Team)"
 date: 2026-01-25
 description: We are looking for research interns to build a powerful multimodal semantic retrieval system at Alibaba Qwen.
 tags: hiring recruitment research-intern
 categories: announcements
 ---
 
-It is a well-known fact that data curation is the most critical step in building models. However, the industry often fixates on leaderboard rankings and performance metrics, overlooking a fundamental truth: **the quality of your training data determines the upper bound of your model's potential.**
+**The Mission**
+Data quality determines the upper bound of model potential. We are building a high-performance **Multimodal Semantic Retrieval System** designed to diagnose, curate, and filter **100 Billion+** multimodal data points with extreme speed and flexibility.
 
-## The Mission
+**The Challenge**
+We are looking for collaborators to build the "search engine" for our training data:
 
-We need to deeply understand our data—quantifying specific patterns and detecting biases—with speed and flexibility. This capability is vital for balancing datasets, deduplication, supplementing data, and analyzing live traffic. We are building a powerful multimodal semantic retrieval system that acts as a "magic tool," capable of pinpointing the exact data you need from a vast ocean of information.
+* **Scale:** Architecting systems to handle **100B+** multimodal data entries.
+* **Deep Analysis:** Enabling rapid quantification of patterns, bias detection, and live traffic analysis.
+* **Retrieval:** Developing efficient semantic retrieval algorithms to pinpoint specific high-value data within massive datasets.
 
-## The Goal
+**Who We Are Looking For**
+We are primarily seeking **Research Interns** (exceptional Full-time candidates will also be considered):
 
-We are looking for collaborators to explore this frontier. We have made initial progress and our goal is to build a high-speed diagnostic tool capable of handling over **100B multimodal data points**.
+* **Background:** Strong foundation in Information Retrieval (IR), NLP, Computer Vision, or Big Data Systems.
+* **Expertise:** Experience with **Vector Databases**, **Multimodal Representation Learning** (CLIP, SigLIP), or **LLM Supervised Fine-Tuning (SFT)** pipelines.
+* **Mindset:** Focused on data-centric AI and infrastructure optimization.
 
-## Who We Are
+**Resources & Benefits**
 
-We are the **AIGC Group at Alibaba Qwen** (C-side Business Unit).
+* **Top-tier Infrastructure:** Access to massive computing resources and state-of-the-art AI tools (Cursor, Gemini/Claude Pro, etc.).
+* **Competitive Package:** Market-leading salary, top-spec MacBook, and full catering support.
 
-## The Role
+**Apply**
 
-We are primarily looking for **Research Interns**. However, exceptional candidates for full-time positions (Campus or Experienced hires) will also be considered.
-
-## The Perks
-
-- Competitive market salary.
-- Top-spec MacBook.
-- Unlimited access to AI tools: Cursor, Gemini CLI/Pro, Codex, Claude Code, and more.
-- Free meals (afternoon tea, dinner, late-night snacks).
-
-## Join Us
-
-If you are interested, please send your resume to: **zhengjie.hsj@alibaba-inc.com**
+* **Email:** zhengjie.hsj@alibaba-inc.com
+* **Note:** Please attach your resume and highlight relevant experience in data systems or model fine-tuning.

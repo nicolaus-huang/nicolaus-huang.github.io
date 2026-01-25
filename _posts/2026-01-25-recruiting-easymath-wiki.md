@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "### [Open Source] Team up Core Contributors - Easymath-wiki"
+title: "[Open Source] Team up Core Contributors - Easymath-wiki"
 date: 2026-01-25
 description: Join us in transforming Easymath-wiki into an agent-based mathematical knowledge system that bridges theory and AI applications.
 tags: recruiting mathematics AI agent
