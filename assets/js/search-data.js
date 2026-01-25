@@ -48,9 +48,9 @@ ninja.data = [{
             window.location.href = "/blog/2026/recruiting-easymath-wiki/";
           
         },
-      },{id: "post-hiring-building-the-ultimate-multimodal-data-diagnostic-tool",
+      },{id: "post-hiring-research-intern-ultimate-multimodal-data-diagnostic-tool-alibaba-qwen-team",
         
-          title: "Hiring: Building the Ultimate Multimodal Data Diagnostic Tool",
+          title: "[Hiring] Research Intern - Ultimate Multimodal Data Diagnostic Tool (Alibaba Qwen Team)",
         
         description: "We are looking for research interns to build a powerful multimodal semantic retrieval system at Alibaba Qwen.",
         section: "Posts",
