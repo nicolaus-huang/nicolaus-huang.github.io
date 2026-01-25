@@ -2,7 +2,7 @@ cv:
   name: Huang Shijie
   label: Algorithm Engineer at Alibaba
   email: nicolaus.huang@outlook.com
-  location: Singapore
+  location: Alibaba Xixi Park Zone C, No. 960-1 Wenyi West Road, Yuhang District, Hangzhou, Zhejiang Province, 310099 China
   image: ""
   summary: Algorithm Engineer at Alibaba, working on the Qwen app. Former MSc in Data Science and Machine Learning at the National University of Singapore. Research interests in diffusion models, deep learning, and web development.
 
@@ -29,12 +29,6 @@ cv:
         start_date:
         end_date:
         summary: "Engineered in the Open-Sora project as an intern, optimized the data processing pipeline, training infrastructure and inference engine, contributed inference scaling section in the tech report of Open-Sora 2.0."
-      - company: HUAWEI Noah's Ark Lab
-        position: Deep Learning Researcher Intern
-        location: Singapore
-        start_date:
-        end_date:
-        summary: "Developed interleaved RAG models by VLLM using industrial knowledge, contributed one NIPS Benchmark paper."
     Education:
       - institution: National University of Singapore
         location: Singapore
