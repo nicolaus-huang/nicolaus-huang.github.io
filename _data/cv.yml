@@ -16,21 +16,22 @@ cv:
     Experience:
       - company: Alibaba
         position: Algorithm Engineer
-        start_date:
+        location: Hangzhou, China
+        start_date: 2025-05
         end_date: present
         summary: "Working on the Qwen app. Engineering in data pipeline, implemented instant cross-modal retrieval engine and de-duplication over 6B image data. Contributed in the image captioning, score filtering and world-knowledge re-balancing. Contributed in model application & post-training side, including the LoRA-tuning, tool-using, prompt-enhancer, user intent analysis and few-steps distillation, model quantization and deployment, etc. Contributed to data section in Z-image and one paper submitted in CVPR 2026."
-      - company: Tiamat AI (Startup)
-        position: AIGC Algorithm Engineer Intern
-        location: Shanghai
-        start_date: 2024-03
-        end_date: 2025-01
-        summary: "Conducted research to meet business needs, built models for characterized image generation and story telling, built large-scale data-processing cluster using Ray. Contributed one ICCV paper and one SIGGRAPH Asia paper."
       - company: HPC AI TECHNOLOGY PTE. LTD. (Startup)
         position: Video Generation Engineer Intern
         location: Singapore
         start_date: 2025-01
         end_date: 2025-05
         summary: "Engineered in the Open-Sora project as an intern, optimized the data processing pipeline, training infrastructure and inference engine, contributed inference scaling section in the tech report of Open-Sora 2.0."
+      - company: Tiamat AI (Startup)
+        position: AIGC Algorithm Engineer Intern
+        location: Shanghai
+        start_date: 2024-03
+        end_date: 2025-01
+        summary: "Conducted research to meet business needs, built models for characterized image generation and story telling, built large-scale data-processing cluster using Ray. Contributed one ICCV paper and one SIGGRAPH Asia paper."
     Education:
       - institution: National University of Singapore
         location: Singapore
@@ -117,5 +118,5 @@ cv:
         url: "https://github.com/showlab/PhotoDoodle"
 
     References:
-      - name: "Anonymous"
-        reference: "Available upon request"
+      - name: "Available upon request"
+        reference: ""
