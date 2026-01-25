@@ -85,7 +85,7 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-i-am-currently-recruiting-research-interns-to-work-on-cutting-edge-projects-in-diffusion-models-multimodal-learning-and-aigc-if-you-are-passionate-about-ai-research-and-looking-for-hands-on-experience-feel-free-to-reach-out",
+            },},{id: "news-i-am-currently-recruiting-research-interns-to-work-on-cutting-edge-projects-in-diffusion-models-multimodal-learning-and-aigc-read-more-details-contact-zhengjie-hsj-alibaba-inc-com",
           title: 'I am currently recruiting research interns to work on cutting-edge projects in diffusion...',
           description: "",
           section: "News",},{id: "teachings-data-science-fundamentals",
