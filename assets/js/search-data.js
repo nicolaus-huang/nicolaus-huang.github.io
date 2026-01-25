@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-hiring-building-the-ultimate-multimodal-data-diagnostic-tool",
+        },{id: "post-recruiting-building-the-future-of-mathematical-education-with-ai",
+        
+          title: "Recruiting: Building the Future of Mathematical Education with AI",
+        
+        description: "Join us in transforming Easymath-wiki into an agent-based mathematical knowledge system that bridges theory and AI applications.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/recruiting-easymath-wiki/";
+          
+        },
+      },{id: "post-hiring-building-the-ultimate-multimodal-data-diagnostic-tool",
         
           title: "Hiring: Building the Ultimate Multimodal Data Diagnostic Tool",
         
@@ -56,7 +67,12 @@ ninja.data = [{
             },},{id: "news-i-am-currently-recruiting-research-interns-to-work-on-cutting-edge-projects-in-diffusion-models-multimodal-learning-and-aigc-read-more-details-contact-zhengjie-hsj-alibaba-inc-com",
           title: 'I am currently recruiting research interns to work on cutting-edge projects in diffusion...',
           description: "",
-          section: "News",},{id: "teachings-data-science-fundamentals",
+          section: "News",},{id: "projects-easymath-wiki",
+          title: 'Easymath-wiki',
+          description: "A mathematics encyclopedia built and maintained by undergraduate mathematics students, embracing the Agent era",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/easymath-wiki/";
+            },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
           section: "Teachings",handler: () => {
