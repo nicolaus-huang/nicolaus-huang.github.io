@@ -85,9 +85,14 @@ cv:
 
     Volunteer: []
     Interests:
-      - Strategic games
-      - Writing
-      - Reading
+      - name: AI System Engineering
+        keywords: "Diffusion Models, Multimodal Learning, Video Generation, AI System Engineering"
+      - name: Strategic Games
+        keywords: "Strategy, Game Theory, Game Design, Game Development"
+      - name: Writing
+        keywords: "Writing, Literature, Creative Writing, Fiction"
+      - name: Reading
+        keywords: "Reading, Books, Literature, Fiction"
     Certificates:
       - name: "Class C1 Motor Vehicle Driving License"
 
@@ -112,4 +117,5 @@ cv:
         url: "https://github.com/showlab/PhotoDoodle"
 
     References:
-      - "Available upon request"
+      - name: "Anonymous"
+        reference: "Available upon request"
