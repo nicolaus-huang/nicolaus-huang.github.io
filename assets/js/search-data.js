@@ -37,9 +37,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-recruiting-building-the-future-of-mathematical-education-with-ai",
+        },{id: "post-open-source-team-up-core-contributors-easymath-wiki",
         
-          title: "Recruiting: Building the Future of Mathematical Education with AI",
+          title: "### [Open Source] Team up Core Contributors - Easymath-wiki",
         
         description: "Join us in transforming Easymath-wiki into an agent-based mathematical knowledge system that bridges theory and AI applications.",
         section: "Posts",
@@ -59,9 +59,9 @@ ninja.data = [{
             window.location.href = "/blog/2026/hiring-multimodal-data-diagnostic-tool/";
           
         },
-      },{id: "post-hiring-digital-avatar-interns-building-the-future-of-personal-ai-assistants",
+      },{id: "post-hiring-research-intern-live-avatar-alibaba-qwen-team",
         
-          title: "Hiring: Digital Avatar Interns - Building the Future of Personal AI Assistants",
+          title: "[Hiring] Research Intern - Live Avatar (Alibaba Qwen Team)",
         
         description: "Join us in bringing Live Avatar to Qwen App and revolutionizing how people interact with AI and present themselves online.",
         section: "Posts",
