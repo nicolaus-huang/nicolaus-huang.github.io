@@ -42,5 +42,5 @@ Prior to Alibaba, I obtained my M.Sc. in Data Science and Machine Learning from 
 I am actively looking for passionate Research Interns to join the Qwen team. If you are interested in the following topics, please reach out:
 
 * **[Live Avatar](https://liveavatar.github.io/):** Real-time, infinite-length avatar generation (requires Diffusion/Video Gen exp).
-* **[Multimodal Data Systems](https://github.com/Alibaba-Quark/LiveAvatar):** Building retrieval systems for **100B+** data points (requires RAG/Vector DB/SFT exp).
+* **[Multimodal Data Systems](https://nicolaus-huang.github.io/blog/2026/hiring-multimodal-data-diagnostic-tool/):** Building retrieval systems for **100B+** data points (requires RAG/Vector DB/SFT exp).
 * **[Easymath-wiki](https://easymath-wiki.org/):** Open-source contribution for AI-driven math education.
