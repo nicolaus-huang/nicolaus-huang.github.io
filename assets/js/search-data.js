@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "books-the-godfather",
+        },{id: "post-hiring-building-the-ultimate-multimodal-data-diagnostic-tool",
+        
+          title: "Hiring: Building the Ultimate Multimodal Data Diagnostic Tool",
+        
+        description: "We are looking for research interns to build a powerful multimodal semantic retrieval system at Alibaba Qwen.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/hiring-multimodal-data-diagnostic-tool/";
+          
+        },
+      },{id: "books-the-godfather",
           title: 'The Godfather',
           description: "",
           section: "Books",handler: () => {
