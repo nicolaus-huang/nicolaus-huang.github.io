@@ -58,11 +58,6 @@ ninja.data = [{
           description: "A mathematics encyclopedia built and maintained by undergraduate mathematics students, embracing the Agent era",
           section: "Projects",handler: () => {
               window.location.href = "/projects/easymath-wiki/";
-            },},{id: "projects-live-avatar",
-          title: 'Live Avatar',
-          description: "Real-time streaming avatar generation with infinite-length interactive video",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/liveavatar/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
