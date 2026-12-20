@@ -17,7 +17,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at thebottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
@@ -37,10 +37,3 @@ At Alibaba, I focus on:
 * **Model Engineering:** working on post-training (SFT/RLHF), quantization, and efficient deployment of foundation models.
 
 Prior to Alibaba, I obtained my M.Sc. in Data Science and Machine Learning from the **National University of Singapore (NUS)** and conducted research at **Tiamat AI** and **HPC-AI Tech**. My research has been published in top-tier venues including **ICCV** and **SIGGRAPH Asia**.
-
-**🔥 I am Hiring!**
-I am actively looking for passionate Research Interns to join the Qwen team. If you are interested in the following topics, please reach out:
-
-* **[Live Avatar](https://liveavatar.github.io/):** Real-time, infinite-length avatar generation (requires Diffusion/Video Gen exp).
-* **[Multimodal Data Systems](https://nicolaus-huang.github.io/blog/2026/hiring-multimodal-data-diagnostic-tool/):** Building retrieval systems for **100B+** data points (requires RAG/Vector DB/SFT exp).
-* **[Easymath-wiki](https://easymath-wiki.org/):** Open-source contribution for AI-driven math education.
