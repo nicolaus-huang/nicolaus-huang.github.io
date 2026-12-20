@@ -17,13 +17,13 @@ cv:
         position: Algorithm Engineer
         start_date: 2026-04
         end_date: present
-        summary: "Working on image generation and editing models. Data curation, caption design and training-mix rebalancing; large-scale post-training and distillation experiments and the infrastructure to run them."
+        summary: "Working on image generation and editing models, with a focus on training data and post-training."
       - company: Alibaba
         position: Algorithm Engineer
         location: Hangzhou
         start_date: 2025-05
         end_date: 2026-04
-        summary: "Worked on the Qwen app. Engineering in data pipeline, implemented instant cross-modal retrieval engine and de-duplication over 6B image data. Contributed in the image captioning, score filtering and world-knowledge re-balancing. Contributed in model application & post-training side, including the LoRA-tuning, tool-using, prompt-enhancer, user intent analysis and few-steps distillation, model quantization and deployment, etc. Contributed to data section in Z-image and one paper submitted in CVPR 2026."
+        summary: "Worked on image and video generation models and large-scale multimodal data systems."
       - company: HPC AI TECHNOLOGY PTE. LTD. (Startup)
         position: Video Generation Engineer Intern
         location: Singapore
