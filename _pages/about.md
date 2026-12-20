@@ -2,16 +2,11 @@
 layout: about
 title: About
 permalink: /
-subtitle: Algorithm Engineer at Alibaba.
+subtitle: Algorithm Engineer at ByteDance.
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Alibaba Xixi Park Zone C</p>
-    <p>No. 960-1 Wenyi West Road</p>
-    <p>Yuhang District, Hangzhou</p>
-    <p>Zhejiang Province, 310099 China</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at thebottom of the page
@@ -29,11 +24,11 @@ latest_posts:
 
 **About Me**
 
-I am an **Algorithm Engineer at Alibaba Group**, currently working on the **Qwen App** (C-side). My expertise lies at the intersection of **Generative AI** and **Large-Scale Systems**, bridging the gap between cutting-edge research and production deployment.
+I am an **Algorithm Engineer at ByteDance**, working on image generation and editing models. My expertise lies at the intersection of **Generative AI** and **Large-Scale Systems**, bridging the gap between cutting-edge research and production deployment.
 
-At Alibaba, I focus on:
+At ByteDance, I focus on:
 
-* **Multimodal Data Retrival:** Architecting instant cross-modal retrieval engines handling **10B+ multimodal data**.
-* **Model Engineering:** working on post-training (SFT/RLHF), quantization, and efficient deployment of foundation models.
+- **Data for Generative Models:** Data curation, caption design, and training-mix rebalancing for image generation and editing.
+- **Post-Training:** Large-scale post-training and distillation experiments, and the infrastructure to run them.
 
-Prior to Alibaba, I obtained my M.Sc. in Data Science and Machine Learning from the **National University of Singapore (NUS)** and conducted research at **Tiamat AI** and **HPC-AI Tech**. My research has been published in top-tier venues including **ICCV** and **SIGGRAPH Asia**.
+Previously, I was an Algorithm Engineer at **Alibaba**, where I contributed to **Z-Image** and **Live Avatar** and built deduplication, clustering, and cross-modal retrieval systems for multi-billion-image corpora. Before that, I obtained my M.Sc. in Data Science and Machine Learning from the **National University of Singapore (NUS)** and conducted research at **Tiamat AI** and **HPC-AI Tech**. My research has been published in top-tier venues including **ICCV**, **ECCV**, and **SIGGRAPH Asia**.

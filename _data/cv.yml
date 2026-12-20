@@ -1,10 +1,9 @@
 cv:
   name: Huang Shijie
-  label: Algorithm Engineer at Alibaba
+  label: Algorithm Engineer at ByteDance
   email: nicolaus.huang@outlook.com
-  location: Alibaba Xixi Park Zone C, No. 960-1 Wenyi West Road, Yuhang District, Hangzhou, Zhejiang Province, 310099 China
   image: ""
-  summary: Algorithm Engineer at Alibaba, working on the Qwen app. Former MSc in Data Science and Machine Learning at the National University of Singapore. Research interests in diffusion models, deep learning, and web development.
+  summary: Algorithm Engineer at ByteDance, working on image generation and editing models. Former MSc in Data Science and Machine Learning at the National University of Singapore. Research interests in diffusion models, deep learning, and web development.
 
   social_networks:
     - network: LinkedIn
@@ -14,12 +13,17 @@ cv:
 
   sections:
     Experience:
+      - company: ByteDance
+        position: Algorithm Engineer
+        start_date: 2026-04
+        end_date: present
+        summary: "Working on image generation and editing models. Data curation, caption design and training-mix rebalancing; large-scale post-training and distillation experiments and the infrastructure to run them."
       - company: Alibaba
         position: Algorithm Engineer
         location: Hangzhou
         start_date: 2025-05
-        end_date: present
-        summary: "Working on the Qwen app. Engineering in data pipeline, implemented instant cross-modal retrieval engine and de-duplication over 6B image data. Contributed in the image captioning, score filtering and world-knowledge re-balancing. Contributed in model application & post-training side, including the LoRA-tuning, tool-using, prompt-enhancer, user intent analysis and few-steps distillation, model quantization and deployment, etc. Contributed to data section in Z-image and one paper submitted in CVPR 2026."
+        end_date: 2026-04
+        summary: "Worked on the Qwen app. Engineering in data pipeline, implemented instant cross-modal retrieval engine and de-duplication over 6B image data. Contributed in the image captioning, score filtering and world-knowledge re-balancing. Contributed in model application & post-training side, including the LoRA-tuning, tool-using, prompt-enhancer, user intent analysis and few-steps distillation, model quantization and deployment, etc. Contributed to data section in Z-image and one paper submitted in CVPR 2026."
       - company: HPC AI TECHNOLOGY PTE. LTD. (Startup)
         position: Video Generation Engineer Intern
         location: Singapore
