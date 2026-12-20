@@ -29,13 +29,13 @@ cv:
         location: Singapore
         start_date: 2025-01
         end_date: 2025-05
-        summary: "Engineered in the Open-Sora project as an intern, optimized the data processing pipeline, training infrastructure and inference engine, contributed inference scaling section in the tech report of Open-Sora 2.0."
+        summary: "Worked on the Open-Sora video generation project."
       - company: Tiamat AI (Startup)
         position: AIGC Algorithm Engineer Intern
         location: Shanghai
         start_date: 2024-03
         end_date: 2025-01
-        summary: "Conducted research to meet business needs, built models for characterized image generation and story telling, built large-scale data-processing cluster using Ray. Contributed one ICCV paper and one SIGGRAPH Asia paper."
+        summary: "Worked on image generation research and large-scale data processing."
     Education:
       - institution: National University of Singapore
         location: Singapore
@@ -98,8 +98,7 @@ cv:
         keywords: "Writing, Literature, Creative Writing, Fiction"
       - name: Reading
         keywords: "Reading, Books, Literature, Fiction"
-    Certificates:
-      - name: "Class C1 Motor Vehicle Driving License"
+    Certificates: []
 
     Projects:
       - name: "Easymath-wiki"
@@ -112,7 +111,7 @@ cv:
         description: "Streaming real-time audio-driven avatar generation with infinite length"
         url: "https://github.com/Alibaba-Quark/LiveAvatar"
       - name: "Open-Sora"
-        description: "Training a commercial-level video generation model, contributed to data processing pipeline and inference engine optimization"
+        description: "Training a commercial-level video generation model"
         url: "https://github.com/hpcaitech/Open-Sora"
       - name: "ProcessPainter"
         description: "Learning to draw from sequence data, presented at SIGGRAPH Asia 2024"
