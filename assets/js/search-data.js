@@ -48,37 +48,12 @@ ninja.data = [{
             window.location.href = "/blog/2026/recruiting-easymath-wiki/";
           
         },
-      },{id: "post-hiring-research-intern-multimodal-data-retrival-alibaba-qwen-team",
-        
-          title: "[Hiring] Research Intern - Multimodal Data Retrival (Alibaba Qwen Team)",
-        
-        description: "We are looking for research interns to build a powerful multimodal semantic retrieval system at Alibaba Qwen.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/hiring-multimodal-data-diagnostic-tool/";
-          
-        },
-      },{id: "post-hiring-research-intern-live-avatar-alibaba-qwen-team",
-        
-          title: "[Hiring] Research Intern - Live Avatar (Alibaba Qwen Team)",
-        
-        description: "Join us in bringing Live Avatar to Qwen App and revolutionizing how people interact with AI and present themselves online.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/hiring-digital-avatar-interns/";
-          
-        },
       },{id: "books-the-godfather",
           title: 'The Godfather',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-i-am-currently-recruiting-research-interns-to-work-on-cutting-edge-projects-in-diffusion-models-multimodal-learning-and-aigc-read-more-details-contact-zhengjie-hsj-alibaba-inc-com",
-          title: 'I am currently recruiting research interns to work on cutting-edge projects in diffusion...',
-          description: "",
-          section: "News",},{id: "projects-easymath-wiki",
+            },},{id: "projects-easymath-wiki",
           title: 'Easymath-wiki',
           description: "A mathematics encyclopedia built and maintained by undergraduate mathematics students, embracing the Agent era",
           section: "Projects",handler: () => {
